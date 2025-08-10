@@ -1,0 +1,12 @@
+server:
+  port: 8443
+  ssl:
+    enabled: true
+    key-store: file:/Users/raghuveerrohine/spiffe-poc/svids-server/keystore.p12
+    key-store-password: server123
+    key-store-type: PKCS12
+    key-alias: spiffe
+    trust-store: file:/Users/raghuveerrohine/spiffe-poc/svids-server/truststore.p12
+    trust-store-password: trust123
+    trust-store-type: PKCS12
+    client-auth: need
